@@ -49,6 +49,7 @@ A curated, zero-bloat directory of free browser utilities, open-source software,
 - **[OBS Studio](https://obsproject.com/)** — Free, open-source software for screen recording and live streaming.
 - **[FFmpeg](https://ffmpeg.org/)** — Universal CLI for lossless trimming, container remuxing, and LoudNorm normalization (`-af loudnorm=I=-14:TP=-1:LRA=11`).
 - **[Kdenlive](https://kdenlive.org/)** & **[Shotcut](https://shotcut.org/)** — Free, open-source non-linear video editors with zero watermarks.
+- **[Orkas](https://orkas.ai/agents/video-studio/?source=gh_ytcreators)** — MIT-licensed desktop workspace for macOS and Windows. Its built-in VideoStudio can trim recordings, reframe clips for vertical video, and add timed captions.
 
 ## 2026–2027 Creator Benchmarks & Playbooks
 
