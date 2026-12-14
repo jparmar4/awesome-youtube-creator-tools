@@ -23,6 +23,7 @@ A curated, zero-bloat directory of free browser utilities, open-source software,
 - **[YouTube Sponsorship Rate Calculator](https://www.youtubetoolshub.com/tools/youtube-sponsorship-calculator)** — Brand-deal pricing model based on trailing 10-video median views, niche CPM, exclusivity, and usage rights.
 - **[YouTube Shorts vs. Long-Form Calculator](https://www.youtubetoolshub.com/tools/youtube-shorts-vs-long-form-calculator)** — Side-by-side revenue projection comparing 45% Shorts Creator Pool payouts with 55% long-form AdSense.
 - **[US State YouTube Creator Tax Calculator](https://www.youtubetoolshub.com/tools/creator-tax-calculator)** — Compare sole proprietorship vs. S-Corp (Form 2553) tax estimates across all 50 US states + DC.
+- **[Marquorum Affiliate Commission Calculator](https://marquorum.com/commissions-and-payouts#commission-calculator-title)**. Calculate commission for one Marquorum subscription referral by choosing a plan, an illustrated rate and the number of successful monthly payments.
 
 ## Thumbnails, Packaging & CTR Testing
 
