@@ -55,6 +55,7 @@ A curated, zero-bloat directory of free browser utilities, open-source software,
 - **[YouTube Comment Picker, Giveaway Rules & 50 Community Poll Ideas](https://www.youtubetoolshub.com/blog/youtube-comment-picker-giveaway-community-polls)** — Official contest compliance checklist, retention guardrails, and 50 Community Poll templates.
 - **[January 2027 YouTube CPM Drop: Recovery Dates & Data](https://www.youtubetoolshub.com/blog/youtube-january-2027-cpm-drop-recovery-data)** — Post-Dec 22 Q4-to-Q1 advertiser reset windows and fast-rebounding Q1 niches.
 - **[YouTube Monetization 2027: RPM Shifts & AI Rules Guide](https://www.youtubetoolshub.com/blog/youtube-monetization-2027-changes-rpm-guide)** — Long-form vs. Shorts payout math, AI disclosure compliance, multi-language RPM arbitrage, and W-8BEN tax treaties.
+- **[B2B YouTube Sponsorship Prices]( https://b2binfluencer.marketing/research/sponsorship-prices/)** — Compare per-placement asking prices from 17 published YouTube rate cards, with the median, middle 50% range and source links.
 
 ## Agentic / API Access (MCP & Markdown)
 
